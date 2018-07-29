@@ -6,6 +6,7 @@
     `implementation 'com.google.code.gson:gson:2.8.2'`
 `}`
 
+
 Note that, if you face any error like: **More than one file was found with OS independent path 'META-INF/DEPENDENCIES'** then add following lines in you module's build.gradle file:
 
 `android.packagingOptions {`
@@ -13,6 +14,7 @@ Note that, if you face any error like: **More than one file was found with OS in
     `exclude 'META-INF/LICENSE'`
     `exclude 'META-INF/NOTICE'`
 `}`
+
 
 **For GET request:**
 **Prepare your request model:**
@@ -85,6 +87,7 @@ Now, prepare a callback to receive response/error of API call:
 
     `val apiRequest = ApiRequest(ApiRequest.GET, getStudentListUrl, null, StudentListResponse::class.java, callback)`
     `apiRequest.execute()`
+
 
 
 **For POST request:**
