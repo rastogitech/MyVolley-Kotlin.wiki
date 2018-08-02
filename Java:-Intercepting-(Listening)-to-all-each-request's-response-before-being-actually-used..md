@@ -1,0 +1,1 @@
+For listening to response of each ApiRequest and MultipartRequest requests sent in app, you can register GlobalApiListener in ApiManager class.
