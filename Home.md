@@ -19,7 +19,7 @@ Note that, if you face any error like: **More than one file was found with OS in
 
 
 **If you're coding in Java language then refer:**
-[Using MyVolley with Java](https://github.com/rastogitech/MyVolley-Kotlin/wiki/How-to-use-MyVolley-for-Android-(Using-Java))
+[Using MyVolley with Java](https://github.com/rastogitech/MyVolley-Kotlin/wiki/Java:-How-to-use-MyVolley-for-Android)
 
 **If you are coding in Kotlin language then refer:**
-[Using MyVolley with Kotlin](https://github.com/rastogitech/MyVolley-Kotlin/wiki/How-to-use-MyVolley-for-Android-(Using-Kotlin))
+[Using MyVolley with Kotlin](https://github.com/rastogitech/MyVolley-Kotlin/wiki/Kotlin:-How-to-use-MyVolley-for-Android)
