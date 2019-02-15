@@ -1,8 +1,7 @@
 **1. Add following two dependencies in your module's build.gradle file using:**
 
     dependencies {
-        implementation 'com.myvolley:MyVolley-kotlin:1.0.4'
-        implementation 'com.android.volley:volley:1.1.0'
+        implementation 'com.myvolley:MyVolley-kotlin:1.0.7'
         implementation 'com.google.code.gson:gson:2.8.2'
     }
 
